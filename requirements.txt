@@ -1,0 +1,2 @@
+# Laptop side (Python 3.10 was used). MediaPipe also installs OpenCV and NumPy.
+mediapipe==0.10.21
