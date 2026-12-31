@@ -10,6 +10,12 @@ A small four-wheel rover you drive with hand gestures. A laptop webcam tracks yo
 - Fail-safes: it stops if your hand leaves the camera view or if no command arrives for 0.5 s
 - Runs on a laptop and a Raspberry Pi 4, with no cloud or special hardware for the vision
 
+## Demo
+
+![Gesture recognition: stop, forward, reverse, left, right](gestures.png)
+
+Camera view from `laptop/speed_test.py`. The red dots are MediaPipe's 21 hand landmarks, the green text is the detected command and speed band, and the blue lines mark the three speed bands. In the rover itself, a fist always means speed 0.
+
 ## How it works
 
 ```
@@ -42,6 +48,8 @@ The laptop does all the vision. The Pi never sees an image: it receives a short 
 - 4-wheel chassis with 4 DC gear motors
 - HC-SR04 ultrasonic sensor, with a 1 kOhm and a 2 kOhm resistor
 - 12 V battery and a buck converter (to about 5 V) for the Pi
+
+![Wiring diagram](wiring-diagram.png)
 
 | Signal | Pi pin | Connected to |
 |---|---|---|
